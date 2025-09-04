@@ -9,6 +9,7 @@ if game:GetService("CoreGui"):FindFirstChild("AutoChestsGui") then
     game:GetService("CoreGui"):FindFirstChild("AutoChestsGui"):Destroy()
 end
 
+
 for i,v in pairs(game:GetService("Workspace"):GetDescendants()) do
 if v.Name == "FloatPath" then
 v:Destroy()
@@ -21,10 +22,11 @@ local Frame2 = Instance.new("Frame")
 local TextLabel = Instance.new("TextLabel")
 local KillGui = Instance.new("TextButton")
 local Mini = Instance.new("TextButton")
-local TeleportToChests = Instance.new("TextButton")
+nce.new("TextButton")
 local TeleportToChestsSetting = Instance.new("TextButton")
 local TeleportToChestsDelay = Instance.new("TextBox")
-local AutoCollectChests = Instance.new("TextButton")
+local AutoCollectC
+hests = Instance.new("TextButton")
 local AutoCollectSetting = Instance.new("TextButton")
 local AutoCollectDelay = Instance.new("TextBox")
 local GotoShop = Instance.new("TextButton")
@@ -65,6 +67,7 @@ Part3.Transparency = .9
 
 Part4.Name = "FloatPath"
 Part4.Parent = Workspace
+
 Part4.Anchored = true
 Part4.Size = Vector3.new(10,10,1)
 Part4.Transparency = .9
